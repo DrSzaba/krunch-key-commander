@@ -1,0 +1,4 @@
+﻿# krunch-key-commander
+
+Downloads and updates for this EZ app. Installed copies check this page's
+**Releases** for new versions automatically.
